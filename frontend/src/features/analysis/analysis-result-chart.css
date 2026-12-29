@@ -1,0 +1,46 @@
+.analysis-result-plot {
+  margin: 4px 0;
+  padding: clamp(14px, 2.5vw, 22px);
+  min-width: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-surface);
+  background: var(--color-surface);
+}
+
+.analysis-plot-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.analysis-result-plot .analysis-plot-caption h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.analysis-plot-key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 10px 0 12px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.analysis-plot-key span { display: inline-flex; align-items: center; gap: 6px; }
+.analysis-plot-key i { width: 12px; height: 7px; border-radius: 2px; }
+.analysis-plot-unit { margin-inline-start: auto; }
+.analysis-plot-canvas { width: 100%; min-width: 0; }
+.analysis-result-plot .analysis-plot-note { margin: 8px 0 0; font-size: 12px; color: var(--color-text-muted); }
+.analysis-plot-switch { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 2px; border: 1px solid var(--color-border); border-radius: var(--radius-control); background: var(--color-surface-subtle); }
+.analysis-plot-switch button { min-height: 30px; padding: 4px 10px; border: 0; border-radius: 4px; background: transparent; color: var(--color-text-muted); font: inherit; font-size: 12px; cursor: pointer; transition: background-color 140ms var(--motion-ease), color 140ms var(--motion-ease); }
+.analysis-plot-switch button[aria-pressed="true"] { background: var(--color-surface); color: var(--color-text); box-shadow: 0 1px 2px rgb(15 23 42 / .08); font-weight: 600; }
+.analysis-plot-switch button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+@media (pointer: coarse) { .analysis-plot-switch button { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .analysis-plot-switch button { transition: none; } }
